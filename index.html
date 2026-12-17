@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIXO - Tic Tac Toe</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicontrixo.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- WELCOME SCREEN -->
+
+        <section id="welcomeScreen" class="screen active">
+
+            <div class="logo">TRIXO<span>.</span></div>
+
+            <p class="tagline">Think Fast. Make Your Move.</p>
+
+            <div class="welcome-grid">
+                <div class="mini-cell blue">X</div>
+                <div class="mini-cell"></div>
+                <div class="mini-cell red">O</div>
+                <div class="mini-cell"></div>
+                <div class="mini-cell red">O</div>
+                <div class="mini-cell"></div>
+                <div class="mini-cell blue">X</div>
+                <div class="mini-cell"></div>
+                <div class="mini-cell blue">X</div>
+            </div>
+
+            <h2>Ready to play?</h2>
+            <p class="description">Choose your game mode.</p>
+
+            <div class="mode-buttons">
+                <button class="primary-btn" onclick="startGame('friend')">
+                    Play with a Friend
+                </button>
+
+                <button class="secondary-btn" onclick="startGame('computer')">
+                    Play with the Computer
+                </button>
+            </div>
+
+            <p class="first-to">FIRST TO 5 WINS</p>
+
+        </section>
+
+
+        <!-- GAME SCREEN -->
+
+        <section id="gameScreen" class="screen">
+
+            <header class="game-header">
+                <h1>TRIXO<span>.</span></h1>
+                <button class="home-btn" onclick="goHome()">Home</button>
+            </header>
+
+            <div class="scoreboard">
+
+                <div class="score-card blue-card">
+                    <span id="playerOneName">PLAYER X</span>
+                    <h2 id="scoreX">0</h2>
+                </div>
+
+                <div class="score-divider">VS</div>
+
+                <div class="score-card red-card">
+                    <span id="playerTwoName">PLAYER O</span>
+                    <h2 id="scoreO">0</h2>
+                </div>
+
+            </div>
+
+            <p class="round-info">FIRST TO 5 POINTS</p>
+
+            <div class="turn-indicator" id="turnIndicator">
+                Blue's Turn (X)
+            </div>
+
+            <div class="game-board" id="gameBoard">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+            </div>
+
+            <div id="resultMessage" class="result-message"></div>
+
+            <button class="new-match-btn" onclick="newMatch()">
+                Start New Match
+            </button>
+
+        </section>
+
+        <footer class="footer">
+            <p>A little creation by <i>Macherla Sarayu</i>.</p>
+            <p>© 2026 Trixo.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
